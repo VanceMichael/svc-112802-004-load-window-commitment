@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ctl-71",
+    "target": "dry-11",
+    "dispatch": "DR-5",
+    "kind": "停机确认",
+    "acceptedAt": "2026-12-04T17:08+08:00"
+  },
+  {
+    "id": "ctl-72",
+    "target": "dry-11",
+    "dispatch": "DR-5",
+    "kind": "解除确认",
+    "acceptedAt": "2026-12-04T17:50+08:00"
+  },
+  {
+    "id": "ctl-73",
+    "target": "paint-8",
+    "dispatch": "DR-6",
+    "kind": "恢复拒绝",
+    "acceptedAt": "2026-12-04T18:35+08:00"
+  }
+]

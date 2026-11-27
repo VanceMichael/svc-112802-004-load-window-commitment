@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P-A",
+    "job": "dry-11",
+    "feeder": "F11",
+    "mandatoryKw": 120,
+    "bufferKwh": 70,
+    "fromAt": "2026-12-04T17:00+08:00",
+    "until": "2026-12-04T18:30+08:00"
+  },
+  {
+    "id": "P-B",
+    "job": "paint-8",
+    "feeder": "F11",
+    "mandatoryKw": 155,
+    "bufferKwh": 35,
+    "fromAt": "2026-12-04T18:00+08:00",
+    "until": "2026-12-04T19:00+08:00"
+  }
+]

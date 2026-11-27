@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r1",
+    "meter": "F11-M",
+    "bucket": "2026-12-04T17:30+08:00",
+    "direction": "购电",
+    "revision": 1,
+    "kwh": 48
+  },
+  {
+    "id": "r2",
+    "meter": "F11-M",
+    "bucket": "2026-12-04T17:30+08:00",
+    "direction": "购电",
+    "revision": 2,
+    "kwh": 56
+  },
+  {
+    "id": "r3",
+    "meter": "F11-M",
+    "bucket": "2026-12-04T18:30+08:00",
+    "direction": "购电",
+    "revision": 1,
+    "kwh": 92
+  }
+]
