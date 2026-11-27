@@ -10,3 +10,4 @@
 | `request.json` | bidKw 是要求答复的削减量，start 与 end 为左闭右开区间 |
 | `control.json` | target 是启停边界上实际受控的设备，acceptedAt 是值班系统确认时刻 |
 | `meter.json` | direction 为购电或回送，revision 为同一电表和区间的修订号 |
+| `feeder.json` | slotMinutes 是计量周期，limits 记录馈线的分时购电上限，baselineKw 为相应区间获确认的基准功率 |
